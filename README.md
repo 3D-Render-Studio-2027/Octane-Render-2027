@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/octane-render-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install Octane Render 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-A78BFA?style=for-the-badge&logo=apple&logoColor=white" alt="Install Octane Render 2027">
   </a>
 </p>
 
